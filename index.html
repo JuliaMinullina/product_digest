@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Продуктовый дайджест</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/xp.css">
+    <link rel="stylesheet" href="css/desktop.css">
+  </head>
+  <body>
+    <div id="desktop">
+      <div id="icons"></div>
+      <button type="button" class="desktop-icon" id="recycle" data-id="recycle" title="Корзина">
+        <span class="icon-svg" id="recycle-art"></span>
+        <span class="icon-label">Корзина</span>
+      </button>
+      <div id="windows"></div>
+    </div>
+
+    <div id="taskbar">
+      <button type="button" id="start-button" aria-expanded="false" aria-haspopup="true">
+        <svg class="flag" viewBox="0 0 22 20" aria-hidden="true">
+          <path fill="#f04a23" d="M0 3.2 8.6 1.6v7.2H0z"/>
+          <path fill="#7cba00" d="M9.6.8 21.5 0v8.6H9.6z"/>
+          <path fill="#00a1f1" d="M0 9.6h8.6V18.2L0 16.8z"/>
+          <path fill="#ffb900" d="M9.6 9.4H21.5v9.4l-11.9-1.2z"/>
+        </svg>
+        <span>Пуск</span>
+      </button>
+      <button type="button" id="show-desktop" title="Отобразить рабочий стол" aria-label="Отобразить рабочий стол">
+        <img src="assets/bliss.jpg" alt="" width="16" height="16" draggable="false">
+      </button>
+      <span class="tb-sep" aria-hidden="true"></span>
+      <div id="tasks"></div>
+      <div id="tray"><time id="clock">--:--</time></div>
+    </div>
+
+    <div id="start-menu" hidden>
+      <div class="sm-header">
+        <img class="sm-avatar" src="assets/bliss.jpg" alt="">
+        <div class="sm-user">Дайджест</div>
+      </div>
+      <div class="sm-body">
+        <div class="sm-left" id="start-digests"></div>
+        <div class="sm-right" id="start-places"></div>
+      </div>
+      <div class="sm-footer">
+        <button type="button" data-action="logoff">Выход из системы</button>
+        <button type="button" data-action="shutdown">Выключение</button>
+      </div>
+    </div>
+
+    <div id="context-menu" hidden role="menu"></div>
+
+    <div id="shutdown" hidden>
+      <div class="shutdown-card">
+        <p class="shutdown-title" id="shutdown-title">Завершение работы</p>
+        <p id="shutdown-text">Компьютер выключается.</p>
+        <button type="button" id="shutdown-back">Вернуться</button>
+      </div>
+    </div>
+
+    <script src="js/digests.js"></script>
+    <script src="js/desktop.js"></script>
+  </body>
+</html>
